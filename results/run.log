@@ -1,0 +1,33 @@
+﻿Loaded cached features: artifacts\cache\feature_dataset.joblib
+
+=== CV candidate: Logistic regression (balanced, PCA) ===
+  fold 1: acc=0.9519 macro-F1=0.7934 balanced-acc=0.7748 fit=5.3s
+  fold 2: acc=0.7599 macro-F1=0.4713 balanced-acc=0.6958 fit=5.5s
+  fold 3: acc=0.6173 macro-F1=0.3738 balanced-acc=0.5081 fit=3.7s
+
+=== CV candidate: Random forest (unweighted, full features) ===
+  fold 1: acc=0.9550 macro-F1=0.7821 balanced-acc=0.7028 fit=46.1s
+  fold 2: acc=0.8594 macro-F1=0.5659 balanced-acc=0.7461 fit=48.4s
+  fold 3: acc=0.8897 macro-F1=0.4979 balanced-acc=0.5618 fit=42.0s
+
+=== CV candidate: HistGradientBoosting (weight power 0.3, full features) ===
+  fold 1: acc=0.9532 macro-F1=0.7468 balanced-acc=0.6746 fit=21.6s
+  fold 2: acc=0.8209 macro-F1=0.5242 balanced-acc=0.7343 fit=21.4s
+  fold 3: acc=0.8774 macro-F1=0.5497 balanced-acc=0.6082 fit=21.7s
+
+=== CV candidate: LightGBM (weight power 0.3, full features) ===
+  fold 1: acc=0.9520 macro-F1=0.7328 balanced-acc=0.6633 fit=9.9s
+  fold 2: acc=0.8242 macro-F1=0.5267 balanced-acc=0.7294 fit=9.7s
+  fold 3: acc=0.8841 macro-F1=0.5453 balanced-acc=0.6098 fit=10.1s
+
+Grouped CV completed in 252.5s
+
+Selected model: Random forest (unweighted, full features) (mean validation macro-F1=0.6153)
+Refitting on all DS1 records and evaluating once on held-out DS2...
+
+Held-out DS2 results — accuracy=0.9285, macro-F1=0.6291, balanced accuracy=0.6291
+  N: precision=0.9501 recall=0.9721 F1=0.9610 support=42180
+  S: precision=0.2614 recall=0.0774 F1=0.1195 support=1782
+  V: precision=0.7780 recall=0.8378 F1=0.8068 support=3588
+Total runtime: 334.2s
+Artifacts written to E:\data\生物医学信号处理\bmsp-ecg-arrhythmia\results

@@ -1,0 +1,5 @@
+fine_aami_class,primary_target_class,train,test,total
+N,N,47909,42180,90089
+S,S,999,1782,2781
+V,V,3807,3201,7008
+F,V,415,387,802

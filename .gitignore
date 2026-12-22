@@ -1,0 +1,18 @@
+# Local environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded raw data (re-download with `python -m bmsp_ecg download`)
+data/mitdb/*.dat
+data/mitdb/*.hea
+data/mitdb/*.atr
+
+# Large regenerable feature cache
+artifacts/
+
+# Operating-system noise
+.DS_Store
+Thumbs.db
+

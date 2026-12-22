@@ -1,0 +1,132 @@
+{
+  "project": "Interpretable single-lead ECG beat classification across unseen patients",
+  "author": "Anonymous course project author",
+  "student_id": "withheld for public release",
+  "course": "Biomedical Signal Processing, Fall 2026",
+  "run_utc": "2026-12-22T11:00:07.541089+00:00",
+  "seed": 2026,
+  "data_source": "https://physionet.org/content/mitdb/1.0.0/",
+  "database_version": "1.0.0",
+  "data_directory": "E:\\data\\生物医学信号处理\\bmsp-ecg-arrhythmia\\data\\mitdb",
+  "output_directory": "E:\\data\\生物医学信号处理\\bmsp-ecg-arrhythmia\\results",
+  "ds1_records": [
+    "101",
+    "106",
+    "108",
+    "109",
+    "112",
+    "114",
+    "115",
+    "116",
+    "118",
+    "119",
+    "122",
+    "124",
+    "201",
+    "203",
+    "205",
+    "207",
+    "208",
+    "209",
+    "215",
+    "220",
+    "223",
+    "230",
+    "202"
+  ],
+  "ds2_records": [
+    "100",
+    "103",
+    "105",
+    "111",
+    "113",
+    "117",
+    "121",
+    "123",
+    "200",
+    "210",
+    "212",
+    "213",
+    "214",
+    "219",
+    "221",
+    "222",
+    "228",
+    "231",
+    "232",
+    "233",
+    "234"
+  ],
+  "excluded_paced_records": [
+    "102",
+    "104",
+    "107",
+    "217"
+  ],
+  "n_protocol_records": 44,
+  "n_usable_beats": 100680,
+  "sampling_rate_hz": 360,
+  "lead": "MLII",
+  "bandpass_hz": [
+    0.5,
+    40.0
+  ],
+  "filter": "fourth-order zero-phase Butterworth",
+  "beat_window_ms": [
+    -250,
+    400
+  ],
+  "window_samples": 234,
+  "cv": {
+    "type": "StratifiedGroupKFold",
+    "n_splits": 3,
+    "shuffle": true,
+    "random_state": 2026,
+    "group": "patient record"
+  },
+  "candidates": [
+    {
+      "key": "lr_balanced_pca",
+      "display_name": "Logistic regression (balanced, PCA)",
+      "model_name": "logreg_balanced",
+      "use_pca": true,
+      "weight_power": 1.0
+    },
+    {
+      "key": "rf_unweighted_raw",
+      "display_name": "Random forest (unweighted, full features)",
+      "model_name": "rf_unweighted",
+      "use_pca": false,
+      "weight_power": 0.0
+    },
+    {
+      "key": "hgb_raw_p030",
+      "display_name": "HistGradientBoosting (weight power 0.3, full features)",
+      "model_name": "hgb_balanced",
+      "use_pca": false,
+      "weight_power": 0.3
+    },
+    {
+      "key": "lgbm_raw_p030",
+      "display_name": "LightGBM (weight power 0.3, full features)",
+      "model_name": "lgbm_tuned",
+      "use_pca": false,
+      "weight_power": 0.3
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "lightgbm": "4.7.0",
+    "wfdb": "6.3.0",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26320-SP0",
+  "cpu_count": 16,
+  "final_fit_time_s": 75.25797930000408,
+  "total_pipeline_seconds": 331.92783390000113
+}

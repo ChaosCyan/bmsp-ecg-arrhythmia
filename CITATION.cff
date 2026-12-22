@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Interpretable Single-Lead ECG Arrhythmia Classification: A Subject-Disjoint Benchmark on MIT-BIH"
+message: "If you use this course project, please cite the code repository and the underlying MIT-BIH database."
+type: software
+authors:
+  - name: "Anonymous course project author"
+version: 1.0.0
+date-released: "2026-12-22"
+license: MIT
+keywords:
+  - biomedical signal processing
+  - electrocardiography
+  - arrhythmia
+  - MIT-BIH
+  - reproducible research
+references:
+  - type: dataset
+    title: "MIT-BIH Arrhythmia Database (version 1.0.0)"
+    authors:
+      - family-names: Moody
+        given-names: George
+      - family-names: Mark
+        given-names: Roger
+    year: 2005
+    doi: 10.13026/C2F305

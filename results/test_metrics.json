@@ -1,0 +1,76 @@
+{
+  "overall": {
+    "accuracy": 0.9284542586750789,
+    "balanced_accuracy": 0.6291177358301691,
+    "macro_f1": 0.6290741669940701,
+    "weighted_f1": 0.917805728071576,
+    "cohen_kappa": 0.6200852295569671,
+    "matthews_corrcoef": 0.6249544244001547,
+    "macro_precision": 0.6631347708519657,
+    "macro_recall": 0.6291177358301691,
+    "per_class": {
+      "N": {
+        "precision": 0.9500903656332546,
+        "recall": 0.9721194879089616,
+        "f1": 0.9609786964775364,
+        "support": 42180,
+        "auroc_ovr": 0.9031459281981187,
+        "average_precision": 0.9844663282974291
+      },
+      "S": {
+        "precision": 0.26136363636363635,
+        "recall": 0.07744107744107744,
+        "f1": 0.11948051948051948,
+        "support": 1782,
+        "auroc_ovr": 0.6828596602765601,
+        "average_precision": 0.13262542358490492
+      },
+      "V": {
+        "precision": 0.7779503105590062,
+        "recall": 0.8377926421404682,
+        "f1": 0.8067632850241546,
+        "support": 3588,
+        "auroc_ovr": 0.9786821186453873,
+        "average_precision": 0.8950367608107689
+      }
+    },
+    "confusion_matrix": [
+      [
+        41004,
+        373,
+        803
+      ],
+      [
+        1589,
+        138,
+        55
+      ],
+      [
+        565,
+        17,
+        3006
+      ]
+    ],
+    "macro_ovr_auroc": 0.8548959023733554
+  },
+  "cluster_bootstrap": {
+    "accuracy": {
+      "estimate": 0.9284542586750789,
+      "ci_lower": 0.8564476247369166,
+      "ci_upper": 0.9753704675765162,
+      "bootstrap_mean": 0.9282220684115287,
+      "bootstrap_std": 0.031055643235271567
+    },
+    "macro_f1": {
+      "estimate": 0.6290741669940701,
+      "ci_lower": 0.5524541965980062,
+      "ci_upper": 0.7733633979191938,
+      "bootstrap_mean": 0.6445252300632711,
+      "bootstrap_std": 0.05718511434289461
+    },
+    "n_bootstrap": 2000,
+    "seed": 2026,
+    "resampled_unit": "patient record",
+    "records": 21
+  }
+}

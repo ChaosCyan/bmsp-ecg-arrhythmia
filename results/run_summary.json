@@ -1,0 +1,173 @@
+{
+  "selected_candidate": "rf_unweighted_raw",
+  "selected_display_name": "Random forest (unweighted, full features)",
+  "cv_summary": [
+    {
+      "candidate": "rf_unweighted_raw",
+      "display_name": "Random forest (unweighted, full features)",
+      "accuracy_mean": 0.9013555128877847,
+      "accuracy_std": 0.0488725024855552,
+      "balanced_accuracy_mean": 0.6702451656294454,
+      "balanced_accuracy_std": 0.09640914983486892,
+      "macro_f1_mean": 0.6153086362462125,
+      "macro_f1_std": 0.14837714982916494,
+      "weighted_f1_mean": 0.9115578709845117,
+      "weighted_f1_std": 0.03377217352664935,
+      "N_f1_mean": 0.9470591302970832,
+      "N_f1_std": 0.026418465361085042,
+      "S_f1_mean": 0.26906419925321257,
+      "S_f1_std": 0.2503090319243762,
+      "V_f1_mean": 0.629802579188342,
+      "V_f1_std": 0.18180643896357543,
+      "macro_ovr_auroc_mean": 0.9188367155514668,
+      "macro_ovr_auroc_std": 0.03489417901276585,
+      "fit_time_s_mean": 45.5096771999985,
+      "n_splits": 3,
+      "seed": 2026
+    },
+    {
+      "candidate": "hgb_raw_p030",
+      "display_name": "HistGradientBoosting (weight power 0.3, full features)",
+      "accuracy_mean": 0.8838528006763188,
+      "accuracy_std": 0.06636165734997902,
+      "balanced_accuracy_mean": 0.6723657468617819,
+      "balanced_accuracy_std": 0.06311528877848896,
+      "macro_f1_mean": 0.6069044195848582,
+      "macro_f1_std": 0.12184855708743099,
+      "weighted_f1_mean": 0.9004066337470474,
+      "weighted_f1_std": 0.04367298177726825,
+      "N_f1_mean": 0.9367907645913515,
+      "N_f1_std": 0.03776288866707516,
+      "S_f1_mean": 0.27810827748349337,
+      "S_f1_std": 0.12241448865040357,
+      "V_f1_mean": 0.6058142166797295,
+      "V_f1_std": 0.20964845321601344,
+      "macro_ovr_auroc_mean": 0.926208466654774,
+      "macro_ovr_auroc_std": 0.013656464714185974,
+      "fit_time_s_mean": 21.585561833332275,
+      "n_splits": 3,
+      "seed": 2026
+    },
+    {
+      "candidate": "lgbm_raw_p030",
+      "display_name": "LightGBM (weight power 0.3, full features)",
+      "accuracy_mean": 0.8867593377035493,
+      "accuracy_std": 0.06396653268729134,
+      "balanced_accuracy_mean": 0.6675114328524053,
+      "balanced_accuracy_std": 0.05994457032686351,
+      "macro_f1_mean": 0.6016302872491509,
+      "macro_f1_std": 0.1140096632836698,
+      "weighted_f1_mean": 0.9020342862889964,
+      "weighted_f1_std": 0.04156942111117093,
+      "N_f1_mean": 0.9385067034732216,
+      "N_f1_std": 0.036370789592226685,
+      "S_f1_mean": 0.2531446277312597,
+      "S_f1_std": 0.10930214875782093,
+      "V_f1_mean": 0.6132395305429716,
+      "V_f1_std": 0.20369080819641008,
+      "macro_ovr_auroc_mean": 0.9273189937389842,
+      "macro_ovr_auroc_std": 0.004781760650369998,
+      "fit_time_s_mean": 9.884315633336277,
+      "n_splits": 3,
+      "seed": 2026
+    },
+    {
+      "candidate": "lr_balanced_pca",
+      "display_name": "Logistic regression (balanced, PCA)",
+      "accuracy_mean": 0.7763743700681105,
+      "accuracy_std": 0.16786124146003897,
+      "balanced_accuracy_mean": 0.6595548571712023,
+      "balanced_accuracy_std": 0.13699017415659026,
+      "macro_f1_mean": 0.5461896296159234,
+      "macro_f1_std": 0.21957083570193986,
+      "weighted_f1_mean": 0.8257108829917468,
+      "weighted_f1_std": 0.12050835741382351,
+      "N_f1_mean": 0.8647068836003265,
+      "N_f1_std": 0.10770417607624454,
+      "S_f1_mean": 0.304043526885664,
+      "S_f1_std": 0.2360452008618915,
+      "V_f1_mean": 0.46981847836177987,
+      "V_f1_std": 0.3194820728882374,
+      "macro_ovr_auroc_mean": 0.7969105136800406,
+      "macro_ovr_auroc_std": 0.1644271311403423,
+      "fit_time_s_mean": 4.84359329999764,
+      "n_splits": 3,
+      "seed": 2026
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.9284542586750789,
+    "balanced_accuracy": 0.6291177358301691,
+    "macro_f1": 0.6290741669940701,
+    "weighted_f1": 0.917805728071576,
+    "cohen_kappa": 0.6200852295569671,
+    "matthews_corrcoef": 0.6249544244001547,
+    "macro_precision": 0.6631347708519657,
+    "macro_recall": 0.6291177358301691,
+    "per_class": {
+      "N": {
+        "precision": 0.9500903656332546,
+        "recall": 0.9721194879089616,
+        "f1": 0.9609786964775364,
+        "support": 42180,
+        "auroc_ovr": 0.9031459281981187,
+        "average_precision": 0.9844663282974291
+      },
+      "S": {
+        "precision": 0.26136363636363635,
+        "recall": 0.07744107744107744,
+        "f1": 0.11948051948051948,
+        "support": 1782,
+        "auroc_ovr": 0.6828596602765601,
+        "average_precision": 0.13262542358490492
+      },
+      "V": {
+        "precision": 0.7779503105590062,
+        "recall": 0.8377926421404682,
+        "f1": 0.8067632850241546,
+        "support": 3588,
+        "auroc_ovr": 0.9786821186453873,
+        "average_precision": 0.8950367608107689
+      }
+    },
+    "confusion_matrix": [
+      [
+        41004,
+        373,
+        803
+      ],
+      [
+        1589,
+        138,
+        55
+      ],
+      [
+        565,
+        17,
+        3006
+      ]
+    ],
+    "macro_ovr_auroc": 0.8548959023733554
+  },
+  "bootstrap": {
+    "accuracy": {
+      "estimate": 0.9284542586750789,
+      "ci_lower": 0.8564476247369166,
+      "ci_upper": 0.9753704675765162,
+      "bootstrap_mean": 0.9282220684115287,
+      "bootstrap_std": 0.031055643235271567
+    },
+    "macro_f1": {
+      "estimate": 0.6290741669940701,
+      "ci_lower": 0.5524541965980062,
+      "ci_upper": 0.7733633979191938,
+      "bootstrap_mean": 0.6445252300632711,
+      "bootstrap_std": 0.05718511434289461
+    },
+    "n_bootstrap": 2000,
+    "seed": 2026,
+    "resampled_unit": "patient record",
+    "records": 21
+  },
+  "output_dir": "E:\\data\\生物医学信号处理\\bmsp-ecg-arrhythmia\\results"
+}

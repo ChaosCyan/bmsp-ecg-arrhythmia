@@ -1,0 +1,22 @@
+{
+  "selected_candidate": "rf_unweighted_raw",
+  "selected_display_name": "Random forest (unweighted, full features)",
+  "pipeline_estimator": "RandomForestClassifier",
+  "target_classes": [
+    "N",
+    "S",
+    "V"
+  ],
+  "fusion_policy": "F is merged into the ventricular-origin V target class.",
+  "use_pca": false,
+  "weight_power": 0.0,
+  "n_training_beats": 53130,
+  "n_test_beats": 47550,
+  "n_input_columns_before_encoding": 279,
+  "fit_time_s": 75.25797930000408,
+  "cv_macro_f1_mean": 0.6153086362462125,
+  "cv_macro_f1_std": 0.14837714982916494,
+  "test_accuracy": 0.9284542586750789,
+  "test_macro_f1": 0.6290741669940701,
+  "pca": null
+}
